@@ -1,0 +1,77 @@
+body {
+    background-color: hsl(257, 40%, 49%);
+    background-image: url("../images/bg-desktop.svg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    font-family: 'Poppins', sans-serif;
+    color: white;
+}
+
+.container{
+    display: flex;
+    flex-direction: column;
+}
+
+.social {
+    color: aliceblue;
+    display: flex;
+    gap: 12px;
+    justify-content: right;
+    align-items: center;
+}
+
+.fa-twitter{
+    padding: 10px;
+    border-radius: 100%;
+    border: 2px solid white;
+}
+
+.fa-facebook-f{
+    width: 38px;
+    padding: 10px;
+    border-radius: 100%;
+    border: 2px solid white;
+}
+
+.fa-instagram{
+    padding: 10px;
+    border-radius: 100px;
+    border: 2px solid white;
+}
+
+.huddle{
+    margin: 35px;
+    width: 25%;
+}
+
+.registro a{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: aliceblue;
+    color: hsl(257, 40%, 49%);
+    width: 300px;
+    height: 50px;
+    border-radius: 50px;
+    margin-top: 50px;
+}
+
+.info-principal{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.itens{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+h1 {
+    font-weight: 700;
+}
+
+h4{
+    font-weight: 450;
+}
